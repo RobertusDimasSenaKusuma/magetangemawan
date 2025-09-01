@@ -17,7 +17,7 @@ const PotensiSchema = new mongoose.Schema({
     type: String,
     required: [true, "Deskripsi wajib diisi"],
     trim: true
-  },
+  },git 
   foto: {
     type: String,
     default: ""
